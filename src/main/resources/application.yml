@@ -1,0 +1,7 @@
+server:
+  port: 8080
+
+github:
+  token: ${GITHUB_TOKEN:}
+  api-base-url: https://api.github.com
+  max-parallel-requests: 10
